@@ -34,7 +34,7 @@ permalink: /weeks/week-04/
 
 延伸閱讀：娜塔莉・波恩胥帝希－阿夢德、孔拉德・波恩胥帝希《香料之王：胡椒的世界史與美味料理；關於人類的權力、貪婪和樂趣》，莊仲黎譯，遠足文化，2013。
 
-![《香料之王》封底，德文原書名 Pfeffer]({{ '/assets/images/w04-book-pepper.jpg' | relative_url }})
+![《香料之王》封面，棕色布面上一個芥末黃的胡椒研磨罐剪影]({{ '/assets/images/w04-book-pepper.jpg' | relative_url }})
 
 ## NEXT MOVE｜下一步
 
