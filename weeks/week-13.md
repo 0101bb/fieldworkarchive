@@ -8,10 +8,18 @@ permalink: /weeks/week-13/
 # 未來與期末提案
 
 > 請保留具體的現場、材料、語句或身體感受。
+>
+> 康普茶跟酸種麵包的聚合物，透過身體勞動去敘述慢性病患以積極的勞動姿態顯現出快速勞動的物理距離，並以永續環保行碳足跡爆棚的假議題
 
 ## TRACE｜痕跡
 
 放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
+
+![四個玻璃容器裡發酵中的康普茶，罐口蓋紙巾綁橡皮筋，前方長方盒泡著厚菌母]({{ '/assets/images/w13-kombucha.jpg' | relative_url }})
+
+![砧板上切成兩半的酸種麵包，旁邊一把麵包刀]({{ '/assets/images/w13-sourdough-bread.jpg' | relative_url }})
+
+![白碗裡一團中間凹下去的麵團]({{ '/assets/images/w13-dough.jpg' | relative_url }})
 
 ## FRICTION｜摩擦
 
