@@ -27,6 +27,8 @@ permalink: /weeks/week-05/
 
 描述一個沒有如預期發生的瞬間。
 
+有時候摩擦也許也會從火花變成仙女棒
+
 
 ## CONNECTION｜連結
 
