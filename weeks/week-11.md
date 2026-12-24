@@ -15,6 +15,14 @@ permalink: /weeks/week-11/
 
 放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
 
+時間勞動所生出來的康普寶寶
+
+![手拿玻璃瓶，琥珀色康普茶裡泡著幾片菌母，表面一圈細泡]({{ '/assets/images/w11-kombucha-bottle.jpg' | relative_url }})
+
+![從罐口往下看，茶面浮著一塊圓圓光滑的新菌母]({{ '/assets/images/w11-new-scoby.jpg' | relative_url }})
+
+![重複利用的花蓮百花蜜蜂蜜罐，裡面養著康普茶與菌母]({{ '/assets/images/w11-honey-jar.jpg' | relative_url }})
+
 ## FRICTION｜摩擦
 
 描述一個沒有如預期發生的瞬間。
