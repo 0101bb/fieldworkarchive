@@ -17,6 +17,8 @@ permalink: /weeks/week-12/
 
 描述一個沒有如預期發生的瞬間。
 
+跟康普茶相飲過程中其實有點害怕
+
 
 ## CONNECTION｜連結
 
