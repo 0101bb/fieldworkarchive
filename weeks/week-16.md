@@ -50,6 +50,8 @@ permalink: /weeks/week-16/
 4. 實際運作或觀眾經驗
 5. 影片、聲音或互動版本連結
 
+作品全景照：候補
+
 ![一雙手拿著灰藍色馬克杯，往白碗裡的麵粉倒水]({{ '/assets/images/w16-01.jpg' | relative_url }})
 
 ![白碗裡濕黏的麵團，旁邊一杯橘黃色液體和一碗水]({{ '/assets/images/w16-02.jpg' | relative_url }})
