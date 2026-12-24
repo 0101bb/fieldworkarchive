@@ -15,9 +15,18 @@ permalink: /weeks/week-07/
 
 放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
 
+![從罐口往下看，玻璃罐底一層米色、冒著細泡的酵母液]({{ '/assets/images/w07-starter-bubbles.jpg' | relative_url }})
+
+![手拿幾乎見底的玻璃罐，底部只剩一點乳白殘留，內壁有白痕]({{ '/assets/images/w07-empty-jar.jpg' | relative_url }})
+
+![雕花玻璃桶裡半桶琥珀色康普茶，底部疊著好幾層乳白菌母，上半部結滿水珠]({{ '/assets/images/w07-kombucha-barrel.jpg' | relative_url }})
+
 ## FRICTION｜摩擦
 
 描述一個沒有如預期發生的瞬間。
+
+我發現我一開始不小心把工業酵母放進去養有一種白忙一場的感覺
+康普茶的小時候看起來真的很像剛投胎轉世的靈魂
 
 ## CONNECTION｜連結
 
@@ -26,4 +35,6 @@ permalink: /weeks/week-07/
 ## NEXT MOVE｜下一步
 
 如果把這個發現轉化成工具、介面、規則、身體技術或作品，你下一步會測試什麼？
+
+我想測試我阿嬤會投胎到這個菌母上嗎
 
