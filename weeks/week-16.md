@@ -52,6 +52,8 @@ permalink: /weeks/week-16/
 
 ![作品全景：玻璃門邊的白色長桌，鋪著土黃、米白、深棕的染布與織布，上面擺著夾在寫字板上的酸種圖解、裝麵包的矽膠袋、保鮮盒、一小碟黑色顆粒、小杯、陶碗、鋪白布的碗裡一小塊烤麵包、木盤上的金色小畫框]({{ '/assets/images/w16-panorama.jpg' | relative_url }})
 
+![作品全景另一角度：從長桌正面看，染布與織布攤開，左邊兩塊褐色布、中間一片深棕色的菌膜，後排是寫字板圖解、矽膠袋、保鮮盒與金色小畫框]({{ '/assets/images/w16-panorama-2.jpg' | relative_url }})
+
 ![一雙手拿著灰藍色馬克杯，往白碗裡的麵粉倒水]({{ '/assets/images/w16-01.jpg' | relative_url }})
 
 ![白碗裡濕黏的麵團，旁邊一杯橘黃色液體和一碗水]({{ '/assets/images/w16-02.jpg' | relative_url }})
