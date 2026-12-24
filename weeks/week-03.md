@@ -20,7 +20,12 @@ permalink: /weeks/week-03/
 放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
 2026/10/4 淡水八里 自然保育區 騎腳踏車的不期而遇
 人生第一次這個視角觀看淡水
-照片候補(不知道怎麼上傳)
+
+![考古地層剖面牆，左側紅白標尺由上而下標第一層表土層、第二層近代文化層、第三層十三行文化層，土裡有貝殼與陶片]({{ '/assets/images/w03-strata-wall.jpg' | relative_url }})
+
+![貝塚特寫：灰褐土層裡斜斜嵌滿白色貝殼，夾著紅褐陶片與碎石]({{ '/assets/images/w03-shell-midden.jpg' | relative_url }})
+
+![貝塚另一角：上方散著紅褐陶片與碎石，右邊密集的白色貝殼，下方是平整的泥土]({{ '/assets/images/w03-shell-midden-2.jpg' | relative_url }})
 
 ## FRICTION｜摩擦
 
