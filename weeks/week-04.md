@@ -27,6 +27,8 @@ permalink: /weeks/week-04/
 
 描述一個沒有如預期發生的瞬間。
 
+地板跟我腳底的摩擦
+
 
 ## CONNECTION｜連結
 
