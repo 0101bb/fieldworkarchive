@@ -54,6 +54,8 @@ permalink: /weeks/week-16/
 
 ![作品全景另一角度：從長桌正面看，染布與織布攤開，左邊兩塊褐色布、中間一大片深棕色、像皮革的薄片，後排是寫字板圖解、矽膠袋、保鮮盒與金色小畫框]({{ '/assets/images/w16-panorama-2.jpg' | relative_url }})
 
+![攝影棚米白布幕前，綁低馬尾的人背對鏡頭，穿墨綠無袖洋裝，手臂披著一件米色布接棕綠漸層紋理布料的長外套]({{ '/assets/images/w16-wearing.jpg' | relative_url }})
+
 ![一雙手拿著灰藍色馬克杯，往白碗裡的麵粉倒水]({{ '/assets/images/w16-01.jpg' | relative_url }})
 
 ![白碗裡濕黏的麵團，旁邊一杯橘黃色液體和一碗水]({{ '/assets/images/w16-02.jpg' | relative_url }})
